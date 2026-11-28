@@ -1,4 +1,4 @@
-Global Literacy & Education Trends: An Analytical Study
+# Global Literacy & Education Trends: An Analytical Study
 
 📌 Project Overview
 
